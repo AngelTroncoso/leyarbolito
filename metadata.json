@@ -1,0 +1,6 @@
+{
+  "name": "Ley Arbolito",
+  "description": "Plataforma inteligente de gestión de arbolado urbano e infraestructura verde para la Municipalidad de Huechuraba, Chile.",
+  "requestFramePermissions": ["camera", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
